@@ -23,6 +23,7 @@
   <numberAllowedLength>Variable</numberAllowedLength>
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ПриемНаРаботу.Form.ФормаДокумента</defaultObjectForm>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
   <attributes uuid="66954a1f-cb28-4575-aa86-e74d065dce5b">
@@ -42,6 +43,15 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <forms uuid="1484da64-04aa-40da-8f15-28b5f7bfd0a7">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
   <tabularSections uuid="e336c5d3-29b8-4cc0-9892-9bd7b89bb467">
     <producedTypes>
       <objectType typeId="e8d38f84-f3c9-42a2-87cf-5771e057ee16" valueTypeId="88679f27-423b-4999-91c1-8eee1820f1a1"/>
