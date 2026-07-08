@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="124f3494-e2ec-49bf-ac82-033c021bb2e4">
+  <producedTypes>
+    <objectType typeId="893cd95f-0776-4f12-b283-bbdd1ae385b2" valueTypeId="5eba1d0a-e00c-4841-a1d4-8828cab1d96b"/>
+    <refType typeId="d1063419-290e-4f3d-81cb-3d86f34f7683" valueTypeId="0338b9a3-9a1d-47e4-aee4-df98f2d5b17b"/>
+    <selectionType typeId="e0612100-8d1c-403a-8af9-333607d82eb4" valueTypeId="12c862c9-1183-4e27-b411-cddb81f0eb87"/>
+    <listType typeId="c9295551-9bdd-4e7f-8793-5113f01ae040" valueTypeId="0355a1ae-3629-475a-95ac-698ff9cf03c5"/>
+    <managerType typeId="120e4cd4-7655-49c3-9c2c-d3d32ffd8b19" valueTypeId="f42000e3-be89-4dcd-a2c7-488cc96757e7"/>
+  </producedTypes>
+  <name>ПриемНаРаботу</name>
+  <synonym>
+    <key>ru</key>
+    <value>Прием на работу</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ПриемНаРаботу.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ПриемНаРаботу.Form.ФормаДокумента</defaultObjectForm>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="66954a1f-cb28-4575-aa86-e74d065dce5b">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="1484da64-04aa-40da-8f15-28b5f7bfd0a7">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="e336c5d3-29b8-4cc0-9892-9bd7b89bb467">
+    <producedTypes>
+      <objectType typeId="e8d38f84-f3c9-42a2-87cf-5771e057ee16" valueTypeId="88679f27-423b-4999-91c1-8eee1820f1a1"/>
+      <rowType typeId="eede986a-b931-44b2-bb2b-5ca6e9ffda60" valueTypeId="1eba9bfc-9f97-4061-8e15-a43dcb6fd3c9"/>
+    </producedTypes>
+    <name>Сотрудники</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудники</value>
+    </synonym>
+    <attributes uuid="e48be9f6-f980-430d-ae55-6439a43d05ec">
+      <name>ФИО</name>
+      <synonym>
+        <key>ru</key>
+        <value>ФИО</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>50</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="fee901fa-39f8-457f-93a3-92144c95b345">
+      <name>Должность</name>
+      <synonym>
+        <key>ru</key>
+        <value>Должность</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>50</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+</mdclass:Document>
